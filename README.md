@@ -14,6 +14,7 @@ Paths compared: fixed fiber, 5G fixed wireless, mobile 5G, and LEO satellite.
 | [data/application-qoe.xlsx](data/application-qoe.xlsx) | Application timing for social, messaging, calling, and Teams |
 | [data/youtube-netflix-ott.xlsx](data/youtube-netflix-ott.xlsx) | YouTube and Netflix playback runs |
 | [data/video-quality-uvq.xlsx](data/video-quality-uvq.xlsx) | GoChat and BOTIM video scores from Google UVQ |
+| [data/mobile-fws-uvq-2026-12-02.xlsx](data/mobile-fws-uvq-2026-12-02.xlsx) | New Sharjah 5G FWA GoChat and BOTIM UVQ, recorded 2 December 2026. The folder name is Mobile FWS |
 
 18 November, AUH-Musaffah. These sit beside the September workbooks above. WiFi in the application file is a separate path from September fiber.
 
